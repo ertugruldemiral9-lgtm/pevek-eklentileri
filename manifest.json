@@ -249,7 +249,7 @@
       "id": "movy",
       "name": "Movy",
       "description": "movy.sx — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "version": "12.0.2",
       "author": "Ertuğrul",
       "supportedTypes": [
         "movie",
