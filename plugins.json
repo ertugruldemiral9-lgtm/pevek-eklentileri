@@ -126,6 +126,26 @@
         "name": "KultFilmler2"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=sezonlukdizi.cc&sz=128",
+        "fileHash": "sha256-241c5d30a45deee0a966bf2246348f42b3b5383f7460f62c0ea9a422ef9556c1",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/ertugruldemiral9-lgtm/pevek-eklentileri",
+        "fileSize": 132645,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Ertu\u011frul"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "SezonlukDiziIzle",
+        "description": "Sezonluk Dizi izle (sezonlukdizi.cc) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/SezonlukDiziIzle.cs3",
+        "name": "SezonlukDiziIzle"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=webteizle.info&sz=128",
         "fileHash": "sha256-76ab7148ab082a359a0b7d632a1e43500902699afd671768af29fcb71bb063a8",
         "apiVersion": 1,
