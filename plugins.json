@@ -20,6 +20,26 @@
         "name": "Ddizi"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=ddizimom.biz&sz=128",
+        "fileHash": "sha256-947886c2d0aaef9f66d49b30da8ae4f7867a6f4d84703e831017c8608878594a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/ertugruldemiral9-lgtm/pevek-eklentileri",
+        "fileSize": 132352,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Ertu\u011frul"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "DiziMom",
+        "description": "DiziMom (ddizimom.biz) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/DiziMom.cs3",
+        "name": "DiziMom"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=diziyou.love&sz=128",
         "fileHash": "sha256-69e74a69f233209d9de04ec1632653446005419829cfc9d22bc3849837a0f63e",
         "apiVersion": 1,
