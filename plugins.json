@@ -21,6 +21,27 @@
         "name": "FilmMakinesi"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=128",
+        "fileHash": "sha256-0849389182a11b84332e1cdcd187de176b8579e535e75954492d62d5db1586da",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/ertugruldemiral9-lgtm/pevek-eklentileri",
+        "fileSize": 132603,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Ertu\u011frul"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "FullHDFilmizlesene",
+        "description": "FullHDFilmizlesene (fullhdfilmizlesene.now) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/FullHDFilmizlesene.cs3",
+        "name": "FullHDFilmizlesene"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
         "fileHash": "sha256-c1f84dbc5c14be98a18dd733da9860585bd8c1a03eb69d5b9b89ecfbca9bdcbc",
         "apiVersion": 1,
@@ -127,10 +148,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=sezonlukdizi.cc&sz=128",
-        "fileHash": "sha256-241c5d30a45deee0a966bf2246348f42b3b5383f7460f62c0ea9a422ef9556c1",
+        "fileHash": "sha256-3ed12359a4e62c44fcfb94dc2667e2e0706aec54999768cd856ed30a96911fb8",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/ertugruldemiral9-lgtm/pevek-eklentileri",
-        "fileSize": 132645,
+        "fileSize": 132831,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -139,7 +160,7 @@
         "tvTypes": [
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 12004,
         "internalName": "SezonlukDiziIzle",
         "description": "Sezonluk Dizi izle (sezonlukdizi.cc) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/SezonlukDiziIzle.cs3",
