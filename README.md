@@ -9,6 +9,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/manifest.json`
 
-## Siteler (2)
+## Siteler (3)
 - Hdfilmcehennemi — https://www.hdfilmcehennemi.nl
+- hdfilmcehennemi2 — https://www.hdfilmcehennemi2.biz
 - Webteizle — https://webteizle.info
