@@ -20,6 +20,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/ertugrulde
 - **hdfilmcehennemi2** — https://www.hdfilmcehennemi2.biz
 - **HDFilmDelisi** — https://hdfilmdelisi1.com
 - **HD Film izle** — https://hdfilmizle.net.tr
+- **HD Film Kedisi** — https://hdfilmkedisi.com
 - **JetFilmizle** — https://jetfilmizle.ink
 - **Kült Filmler** — https://kultfilmler.net
 - **Kült Filmler** — https://www.setfilmizle.ltd
