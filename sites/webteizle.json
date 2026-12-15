@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 3,
+  "version": 4,
   "headers": {},
   "search": {
     "url": "{mainUrl}/ || {mainUrl}/yeni-filmler || {mainUrl}/filtre || {mainUrl}/tavsiye-filmler || {mainUrl}/odullu-filmler",
@@ -79,7 +79,14 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": ["youtube.com"],
+    "capturedHosts": [
+      "youtube.com",
+      "st-ok.cdn-vk.ru",
+      "vd296.okcdn.ru",
+      "ok.ru",
+      "iv.okcdn.ru",
+      "tns-counter.ru"
+    ],
     "ajax": []
   },
   "nuvio": {
