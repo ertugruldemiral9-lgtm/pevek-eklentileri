@@ -10,6 +10,7 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/ertugruldemira
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/manifest.json`
 
 ## Siteler
+- **FilmMakinesi** — https://filmmakinesi.to
 - **Hdfilmcehennemi** — https://www.hdfilmcehennemi.nl
 - **hdfilmcehennemi2** — https://www.hdfilmcehennemi2.biz
 - **Webteizle** — https://webteizle.info
