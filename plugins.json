@@ -123,6 +123,27 @@
         "name": "FilmMakinesi"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=filmmodu.cafe&sz=128",
+        "fileHash": "sha256-e5d641668ac741dbac675b3dfd4a01fc2276cf58166de0d1620f711f7371bcb9",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/ertugruldemiral9-lgtm/pevek-eklentileri",
+        "fileSize": 132359,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Ertu\u011frul"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "Filmmodu",
+        "description": "Filmmodu (filmmodu.cafe) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/Filmmodu.cs3",
+        "name": "Filmmodu"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=128",
         "fileHash": "sha256-f3825196f2dc6603535fa422290de5af5c05f80fa3808b81aa70cfbdf983040b",
         "apiVersion": 1,
