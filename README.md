@@ -11,6 +11,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/ertugrulde
 
 ## Siteler
 - **Filmci Abi -** — https://infilmizle.com
+- **Filmci Abi -** — https://filmdozu.net
 - **FilmMakinesi** — https://filmmakinesi.to
 - **FullHDFilmizlesene** — https://www.fullhdfilmizlesene.now
 - **Hdfilmcehennemi** — https://www.hdfilmcehennemi.nl
