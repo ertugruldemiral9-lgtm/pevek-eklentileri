@@ -9,7 +9,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/manifest.json`
 
-## Siteler (16)
+## Siteler (17)
 - Diziyou — https://www.diziyou.love
 - Filmci Abi - — https://infilmizle.com
 - Filmci Abi - — https://filmdozu.net
@@ -18,6 +18,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - HD Film izle — https://hdfilmizle.net.tr
 - Hdfilmcehennemi — https://www.hdfilmcehennemi.nl
 - hdfilmcehennemi2 — https://www.hdfilmcehennemi2.biz
+- HDFilmDelisi — https://hdfilmdelisi1.com
 - JetFilmizle — https://jetfilmizle.ink
 - Kült Filmler — https://kultfilmler.net
 - Kült Filmler — https://www.setfilmizle.ltd
