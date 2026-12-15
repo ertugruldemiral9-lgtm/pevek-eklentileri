@@ -9,11 +9,12 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/manifest.json`
 
-## Siteler (7)
+## Siteler (8)
 - FilmMakinesi — https://filmmakinesi.to
 - Hdfilmcehennemi — https://www.hdfilmcehennemi.nl
 - hdfilmcehennemi2 — https://www.hdfilmcehennemi2.biz
 - JetFilmizle — https://jetfilmizle.ink
 - Kült Filmler — https://kultfilmler.net
 - Kült Filmler — https://www.setfilmizle.ltd
+- Sezonluk Dizi izle — https://sezonlukdizi.cc
 - Webteizle — https://webteizle.info
