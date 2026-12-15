@@ -17,6 +17,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/ertugrulde
 - **FullHDFilmizlesene** — https://www.fullhdfilmizlesene.now
 - **Hdfilmcehennemi** — https://www.hdfilmcehennemi.nl
 - **hdfilmcehennemi2** — https://www.hdfilmcehennemi2.biz
+- **HD Film izle** — https://hdfilmizle.net.tr
 - **JetFilmizle** — https://jetfilmizle.ink
 - **Kült Filmler** — https://kultfilmler.net
 - **Kült Filmler** — https://www.setfilmizle.ltd
