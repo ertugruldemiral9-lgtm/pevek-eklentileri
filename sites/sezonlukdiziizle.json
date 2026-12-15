@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["TvSeries"],
   "iconUrl": "",
-  "version": 3,
+  "version": 4,
   "headers": {},
   "search": {
     "url": "{mainUrl}/ || {mainUrl}/diziler.asp || {mainUrl}/trend || {mainUrl}/forum || {mainUrl}/rastgele/ || {mainUrl}/diziler.asp?tur=mini || {mainUrl}/diziler.asp?tur=animasyon || {mainUrl}/diziler.asp?tur=aile",
@@ -102,7 +102,9 @@
       "e.dtscout.com",
       "t.dtscdn.com",
       "tags.crwdcntrl.net",
-      "nuvorel.top"
+      "nuvorel.top",
+      "ozovxg2t3b2c8m8g.streamruby.net",
+      "dismal-library.pro"
     ],
     "ajax": []
   },
