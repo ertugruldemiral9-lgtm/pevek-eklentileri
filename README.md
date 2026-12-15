@@ -14,5 +14,6 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/ertugrulde
 - **Hdfilmcehennemi** — https://www.hdfilmcehennemi.nl
 - **hdfilmcehennemi2** — https://www.hdfilmcehennemi2.biz
 - **Kült Filmler** — https://kultfilmler.net
+- **Kült Filmler** — https://www.setfilmizle.ltd
 - **Webteizle** — https://webteizle.info
 
