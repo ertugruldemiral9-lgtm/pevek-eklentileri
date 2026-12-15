@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 2,
+  "version": 3,
   "headers": {},
   "search": {
     "url": "{mainUrl}/?s={query}",
@@ -69,7 +69,11 @@
       "vidpapi.xyz",
       "moliy1.com",
       "moliy2.com",
-      "play-lh.googleusercontent.com"
+      "play-lh.googleusercontent.com",
+      "realizationnewestfangs.com",
+      "moliy3.com",
+      "moliy4.com",
+      "moliy5.com"
     ],
     "ajax": []
   },
