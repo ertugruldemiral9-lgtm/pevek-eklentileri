@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/ || {mainUrl}/tr",
@@ -74,7 +74,15 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": [],
+    "capturedHosts": [
+      "moon.goldenkite.top",
+      "zenglobe.top",
+      "youtube.com",
+      "youtube-nocookie.com",
+      "t.co",
+      "analytics.twitter.com",
+      "fonts.googleapis.com"
+    ],
     "ajax": []
   },
   "nuvio": {
