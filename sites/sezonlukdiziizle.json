@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["TvSeries"],
   "iconUrl": "",
-  "version": 2,
+  "version": 3,
   "headers": {},
   "search": {
     "url": "{mainUrl}/ || {mainUrl}/diziler.asp || {mainUrl}/trend || {mainUrl}/forum || {mainUrl}/rastgele/ || {mainUrl}/diziler.asp?tur=mini || {mainUrl}/diziler.asp?tur=animasyon || {mainUrl}/diziler.asp?tur=aile",
@@ -94,7 +94,16 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": ["youtube.com"],
+    "capturedHosts": [
+      "youtube.com",
+      "rap7c5roebejl0.streamruby.net",
+      "n2j9y0x0.bxcdn.net",
+      "rubyvidhub.com",
+      "e.dtscout.com",
+      "t.dtscdn.com",
+      "tags.crwdcntrl.net",
+      "nuvorel.top"
+    ],
     "ajax": []
   },
   "nuvio": {
