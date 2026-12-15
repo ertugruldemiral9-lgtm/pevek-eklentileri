@@ -10,6 +10,7 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/ertugruldemira
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/manifest.json`
 
 ## Siteler
+- **Ddizi** — https://www.ddizi.tel
 - **Diziyou** — https://www.diziyou.love
 - **Filmci Abi -** — https://infilmizle.com
 - **Filmci Abi -** — https://filmdozu.net
