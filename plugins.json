@@ -1,5 +1,25 @@
 [
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=diziyou.love&sz=128",
+        "fileHash": "sha256-003822f8560f536a6d4a200983ba7221b593a8e689667943e7e530cef1cbdd87",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/ertugruldemiral9-lgtm/pevek-eklentileri",
+        "fileSize": 132373,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Ertu\u011frul"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "Diziyou",
+        "description": "Diziyou (diziyou.love) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/Diziyou.cs3",
+        "name": "Diziyou"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=infilmizle.com&sz=128",
         "fileHash": "sha256-ff4af6ab7bc9bb3affe5c82c9621ebc8bf4255315681860b997712facc697595",
         "apiVersion": 1,
