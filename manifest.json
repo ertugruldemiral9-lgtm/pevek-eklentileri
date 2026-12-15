@@ -8,7 +8,7 @@
       "id": "filmmakinesi",
       "name": "FilmMakinesi",
       "description": "filmmakinesi.to — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "version": "12.0.2",
       "author": "Ertuğrul",
       "supportedTypes": [
         "movie",
@@ -30,7 +30,7 @@
       "id": "fullhdfilmizlesene",
       "name": "FullHDFilmizlesene",
       "description": "fullhdfilmizlesene.now — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "version": "12.0.2",
       "author": "Ertuğrul",
       "supportedTypes": [
         "movie",
@@ -74,7 +74,7 @@
       "id": "hdfilmcehennemi2",
       "name": "hdfilmcehennemi2",
       "description": "hdfilmcehennemi2.biz — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "version": "12.0.2",
       "author": "Ertuğrul",
       "supportedTypes": [
         "movie",
