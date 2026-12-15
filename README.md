@@ -9,13 +9,14 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/manifest.json`
 
-## Siteler (20)
+## Siteler (21)
 - Ddizi — https://www.ddizi.tel
 - DiziMom — https://ddizimom.biz
 - Diziyou — https://www.diziyou.love
 - Filmci Abi - — https://infilmizle.com
 - Filmci Abi - — https://filmdozu.net
 - FilmMakinesi — https://filmmakinesi.to
+- Filmmodu — https://filmmodu.cafe
 - FullHDFilmizlesene — https://www.fullhdfilmizlesene.now
 - HD Film izle — https://hdfilmizle.net.tr
 - HD Film Kedisi — https://hdfilmkedisi.com
