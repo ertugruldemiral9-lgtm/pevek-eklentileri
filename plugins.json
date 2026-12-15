@@ -106,10 +106,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=kultfilmler.net&sz=128",
-        "fileHash": "sha256-d0c4f3e775961b1a533a982f8fd39c868b95119d5ce2d8af37571a8b782cd932",
+        "fileHash": "sha256-da120f965678ed23e58eb7c9885d020f20222496d15b07ff4e2bd121c0cab5b5",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/ertugruldemiral9-lgtm/pevek-eklentileri",
-        "fileSize": 132442,
+        "fileSize": 132529,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -119,7 +119,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 12002,
         "internalName": "KultFilmler",
         "description": "K\u00fclt Filmler (kultfilmler.net) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/KultFilmler.cs3",
