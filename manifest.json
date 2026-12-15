@@ -134,6 +134,28 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "filmmodu",
+      "name": "Filmmodu",
+      "description": "filmmodu.cafe — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "Ertuğrul",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/filmmodu.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=filmmodu.cafe&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "fullhdfilmizlesene",
       "name": "FullHDFilmizlesene",
       "description": "fullhdfilmizlesene.now — Pêvek ile üretildi",
