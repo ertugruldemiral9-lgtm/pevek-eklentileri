@@ -1,10 +1,10 @@
 [
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=filmmakinesi.to&sz=128",
-        "fileHash": "sha256-bd0e49f18049d0a23e0c63831da950efaa4f4b3bec55228b03a31e021359515c",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=infilmizle.com&sz=128",
+        "fileHash": "sha256-ff4af6ab7bc9bb3affe5c82c9621ebc8bf4255315681860b997712facc697595",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/ertugruldemiral9-lgtm/pevek-eklentileri",
-        "fileSize": 132825,
+        "fileSize": 132437,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -15,6 +15,48 @@
             "TvSeries"
         ],
         "version": 12001,
+        "internalName": "FilmciAbi",
+        "description": "Filmci Abi - (infilmizle.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/FilmciAbi.cs3",
+        "name": "FilmciAbi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=filmdozu.net&sz=128",
+        "fileHash": "sha256-fcfed7e511dfe32848e1c3197615ed079a99a42b69408d916bc0ad2428c6bd4a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/ertugruldemiral9-lgtm/pevek-eklentileri",
+        "fileSize": 132750,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Ertu\u011frul"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "FilmciAbi2",
+        "description": "Filmci Abi - (filmdozu.net) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/FilmciAbi2.cs3",
+        "name": "FilmciAbi2"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=filmmakinesi.to&sz=128",
+        "fileHash": "sha256-840f94fb095ae225ca34d719b5c44c96ba41337ca3ab36d9b5e1163d0f4db6d7",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/ertugruldemiral9-lgtm/pevek-eklentileri",
+        "fileSize": 132882,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Ertu\u011frul"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12002,
         "internalName": "FilmMakinesi",
         "description": "FilmMakinesi (filmmakinesi.to) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/FilmMakinesi.cs3",
@@ -22,10 +64,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=128",
-        "fileHash": "sha256-0849389182a11b84332e1cdcd187de176b8579e535e75954492d62d5db1586da",
+        "fileHash": "sha256-f3825196f2dc6603535fa422290de5af5c05f80fa3808b81aa70cfbdf983040b",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/ertugruldemiral9-lgtm/pevek-eklentileri",
-        "fileSize": 132603,
+        "fileSize": 132609,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -35,7 +77,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 12002,
         "internalName": "FullHDFilmizlesene",
         "description": "FullHDFilmizlesene (fullhdfilmizlesene.now) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/FullHDFilmizlesene.cs3",
@@ -64,10 +106,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi2.biz&sz=128",
-        "fileHash": "sha256-3b74c9603674a6180b486e1ea715952ddfb124dfdeb97693d839b336b0ad734e",
+        "fileHash": "sha256-f532a362b3473de9c99cf8694adab8307d362888ed1e4a83ac3da7a58e56836d",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/ertugruldemiral9-lgtm/pevek-eklentileri",
-        "fileSize": 132600,
+        "fileSize": 132745,
         "status": 1,
         "language": "en",
         "authors": [
@@ -77,7 +119,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 12002,
         "internalName": "Hdfilmcehennemi2",
         "description": "hdfilmcehennemi2 (hdfilmcehennemi2.biz) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/Hdfilmcehennemi2.cs3",
@@ -106,10 +148,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=kultfilmler.net&sz=128",
-        "fileHash": "sha256-da120f965678ed23e58eb7c9885d020f20222496d15b07ff4e2bd121c0cab5b5",
+        "fileHash": "sha256-5c157e6cb374e5a14dc72c6fc3cf70255b9680b2fc11de568e88515b8a1b78ff",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/ertugruldemiral9-lgtm/pevek-eklentileri",
-        "fileSize": 132529,
+        "fileSize": 132584,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -119,7 +161,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12002,
+        "version": 12003,
         "internalName": "KultFilmler",
         "description": "K\u00fclt Filmler (kultfilmler.net) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/KultFilmler.cs3",
@@ -148,10 +190,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=sezonlukdizi.cc&sz=128",
-        "fileHash": "sha256-3ed12359a4e62c44fcfb94dc2667e2e0706aec54999768cd856ed30a96911fb8",
+        "fileHash": "sha256-763bf985784e55f6098b76ca51ef0be355744643bad2f5496d2131d643ee9b6d",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/ertugruldemiral9-lgtm/pevek-eklentileri",
-        "fileSize": 132831,
+        "fileSize": 132867,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -160,7 +202,7 @@
         "tvTypes": [
             "TvSeries"
         ],
-        "version": 12004,
+        "version": 12005,
         "internalName": "SezonlukDiziIzle",
         "description": "Sezonluk Dizi izle (sezonlukdizi.cc) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/SezonlukDiziIzle.cs3",
@@ -168,10 +210,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=webteizle.info&sz=128",
-        "fileHash": "sha256-76ab7148ab082a359a0b7d632a1e43500902699afd671768af29fcb71bb063a8",
+        "fileHash": "sha256-2b1e78d887ba7357d28d316183629724ceaf27ab277ddb8d02cdffa7d1f0cf53",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/ertugruldemiral9-lgtm/pevek-eklentileri",
-        "fileSize": 132568,
+        "fileSize": 132645,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -181,7 +223,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12003,
+        "version": 12004,
         "internalName": "Webteizle",
         "description": "Webteizle (webteizle.info) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/Webteizle.cs3",
