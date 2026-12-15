@@ -293,9 +293,10 @@
       "id": "sezonlukdiziizle",
       "name": "Sezonluk Dizi izle",
       "description": "sezonlukdizi.cc — Pêvek ile üretildi",
-      "version": "12.0.5",
+      "version": "12.0.6",
       "author": "Ertuğrul",
       "supportedTypes": [
+        "movie",
         "tv"
       ],
       "filename": "providers/sezonlukdiziizle.js",
