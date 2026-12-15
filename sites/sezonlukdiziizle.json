@@ -4,9 +4,9 @@
   "name": "Sezonluk Dizi izle",
   "mainUrl": "https://sezonlukdizi.cc",
   "lang": "tr",
-  "types": ["TvSeries"],
+  "types": ["TvSeries", "Movie"],
   "iconUrl": "",
-  "version": 5,
+  "version": 6,
   "headers": {},
   "search": {
     "url": "{mainUrl}/ || {mainUrl}/diziler.asp || {mainUrl}/trend || {mainUrl}/forum || {mainUrl}/rastgele/ || {mainUrl}/diziler.asp?tur=mini || {mainUrl}/diziler.asp?tur=animasyon || {mainUrl}/diziler.asp?tur=aile",
