@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=diziyou.love&sz=128",
-        "fileHash": "sha256-003822f8560f536a6d4a200983ba7221b593a8e689667943e7e530cef1cbdd87",
+        "fileHash": "sha256-69e74a69f233209d9de04ec1632653446005419829cfc9d22bc3849837a0f63e",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/ertugruldemiral9-lgtm/pevek-eklentileri",
-        "fileSize": 132373,
+        "fileSize": 132429,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -13,7 +13,7 @@
         "tvTypes": [
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 12002,
         "internalName": "Diziyou",
         "description": "Diziyou (diziyou.love) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/Diziyou.cs3",
