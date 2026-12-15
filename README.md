@@ -21,6 +21,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/ertugrulde
 - **JetFilmizle** — https://jetfilmizle.ink
 - **Kült Filmler** — https://kultfilmler.net
 - **Kült Filmler** — https://www.setfilmizle.ltd
+- **LİDERFİLM** — https://liderfilmizle.vip
 - **Movy** — https://www.movy.sx
 - **Sezonluk Dizi izle** — https://sezonlukdizi.cc
 - **Vkfilmizlehd** — https://vkfilmizlehd.net

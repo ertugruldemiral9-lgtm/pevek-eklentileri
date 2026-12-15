@@ -246,6 +246,28 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "liderfilm",
+      "name": "LİDERFİLM",
+      "description": "liderfilmizle.vip — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "Ertuğrul",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/liderfilm.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=liderfilmizle.vip&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "movy",
       "name": "Movy",
       "description": "movy.sx — Pêvek ile üretildi",
