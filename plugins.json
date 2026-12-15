@@ -146,6 +146,27 @@
         "name": "Hdfilmcehennemi2"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmizle.net.tr&sz=128",
+        "fileHash": "sha256-78824b31e5bf54b942888066aee3d9f76a8fde9513dfc24a2faf0fc71a36eef8",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/ertugruldemiral9-lgtm/pevek-eklentileri",
+        "fileSize": 132381,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Ertu\u011frul"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "HDFilmIzle",
+        "description": "HD Film izle (hdfilmizle.net.tr) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/HDFilmIzle.cs3",
+        "name": "HDFilmIzle"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=jetfilmizle.ink&sz=128",
         "fileHash": "sha256-05c6f015f516f769f9025c88e543b094a2f67cc48f2c9971ab2dd9b73c924373",
         "apiVersion": 1,
