@@ -6,7 +6,7 @@
   "lang": "en",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/ || {mainUrl}/filmler/ || {mainUrl}/dizi-izle/ || {mainUrl}/tur/aile-filmleri/ || {mainUrl}/tur/aksiyon-filmleri-izle/",
@@ -74,7 +74,12 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": [],
+    "capturedHosts": [
+      "lcpblhrbfpnzdonmpiqqxnicnihaczucnflwtrchsezhiziwpk.haccodavayup.shop",
+      "prd.jwpltx.com",
+      "vidload.top",
+      "aistream.vidload.top"
+    ],
     "ajax": []
   },
   "nuvio": {
