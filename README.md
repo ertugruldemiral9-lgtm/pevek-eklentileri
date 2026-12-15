@@ -9,8 +9,9 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/manifest.json`
 
-## Siteler (10)
+## Siteler (11)
 - Filmci Abi - — https://infilmizle.com
+- Filmci Abi - — https://filmdozu.net
 - FilmMakinesi — https://filmmakinesi.to
 - FullHDFilmizlesene — https://www.fullhdfilmizlesene.now
 - Hdfilmcehennemi — https://www.hdfilmcehennemi.nl
