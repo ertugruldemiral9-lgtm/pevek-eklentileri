@@ -189,6 +189,27 @@
         "name": "KultFilmler2"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=movy.sx&sz=128",
+        "fileHash": "sha256-7c6e3ba568357273528b649c04c8c18e9087a183439cea3b96a81af7b5a78bea",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/ertugruldemiral9-lgtm/pevek-eklentileri",
+        "fileSize": 132422,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Ertu\u011frul"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "Movy",
+        "description": "Movy (movy.sx) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/Movy.cs3",
+        "name": "Movy"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=sezonlukdizi.cc&sz=128",
         "fileHash": "sha256-763bf985784e55f6098b76ca51ef0be355744643bad2f5496d2131d643ee9b6d",
         "apiVersion": 1,
@@ -207,6 +228,27 @@
         "description": "Sezonluk Dizi izle (sezonlukdizi.cc) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/SezonlukDiziIzle.cs3",
         "name": "SezonlukDiziIzle"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=vkfilmizlehd.net&sz=128",
+        "fileHash": "sha256-5a6602bb294d48fd5cc3a256c5270f4af5a9ca41f78801dd4230d640a48b4e37",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/ertugruldemiral9-lgtm/pevek-eklentileri",
+        "fileSize": 132246,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Ertu\u011frul"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "Vkfilmizlehd",
+        "description": "Vkfilmizlehd (vkfilmizlehd.net) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/Vkfilmizlehd.cs3",
+        "name": "Vkfilmizlehd"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=webteizle.info&sz=128",
