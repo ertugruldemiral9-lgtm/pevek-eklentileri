@@ -230,6 +230,27 @@
         "name": "KultFilmler2"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=liderfilmizle.vip&sz=128",
+        "fileHash": "sha256-27e78cc8b489277fbd85b8ca54cb1914c58cbe66498adc49805cdfdfa25e63de",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/ertugruldemiral9-lgtm/pevek-eklentileri",
+        "fileSize": 132772,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Ertu\u011frul"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "LIDERFILM",
+        "description": "L\u0130DERF\u0130LM (liderfilmizle.vip) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/LIDERFILM.cs3",
+        "name": "LIDERFILM"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=movy.sx&sz=128",
         "fileHash": "sha256-5dae5acb8aedb1d919d9178f4b9aa7d36338534047b3198bba85cae8ae4f6e2a",
         "apiVersion": 1,
@@ -252,19 +273,20 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=sezonlukdizi.cc&sz=128",
-        "fileHash": "sha256-763bf985784e55f6098b76ca51ef0be355744643bad2f5496d2131d643ee9b6d",
+        "fileHash": "sha256-91f6154cae87a56050d91d1adf4eb6dbff44c9f548647e44798a2cddee4947c8",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/ertugruldemiral9-lgtm/pevek-eklentileri",
-        "fileSize": 132867,
+        "fileSize": 132876,
         "status": 1,
         "language": "tr",
         "authors": [
             "Ertu\u011frul"
         ],
         "tvTypes": [
-            "TvSeries"
+            "TvSeries",
+            "Movie"
         ],
-        "version": 12005,
+        "version": 12006,
         "internalName": "SezonlukDiziIzle",
         "description": "Sezonluk Dizi izle (sezonlukdizi.cc) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/ertugruldemiral9-lgtm/pevek-eklentileri/builds/SezonlukDiziIzle.cs3",
