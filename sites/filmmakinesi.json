@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/arama/?s={query}",
@@ -104,7 +104,11 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": [],
+    "capturedHosts": [
+      "fonts.googleapis.com",
+      "closeload.filmmakinesi.to",
+      "srv9.cdnimages1031.cyou"
+    ],
     "ajax": []
   },
   "nuvio": {
