@@ -11,6 +11,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/ertugrulde
 
 ## Siteler
 - **Ddizi** — https://www.ddizi.tel
+- **DiziMom** — https://ddizimom.biz
 - **Diziyou** — https://www.diziyou.love
 - **Filmci Abi -** — https://infilmizle.com
 - **Filmci Abi -** — https://filmdozu.net
