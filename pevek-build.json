@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-15T12:31:04.246Z",
+  "builtAt": "2026-12-15T12:34:59.625Z",
   "repo": "ertugruldemiral9-lgtm/pevek-eklentileri",
-  "sites": 16,
+  "sites": 17,
   "bundles": 0,
   "cloudstreamModules": [
     "Diziyou",
@@ -11,6 +11,7 @@
     "FullHDFilmizlesene",
     "Hdfilmcehennemi",
     "Hdfilmcehennemi2",
+    "HDFilmDelisi",
     "HDFilmIzle",
     "JetFilmizle",
     "KultFilmler",
@@ -21,6 +22,6 @@
     "Vkfilmizlehd",
     "Webteizle"
   ],
-  "nuvioProviders": 16,
+  "nuvioProviders": 17,
   "errors": []
 }
